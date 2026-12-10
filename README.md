@@ -12,6 +12,10 @@
 • Subrayado (HTML): <ins>texto</ins> o <u>texto</u>.
 • Texto de color (en issues/PRs): `#RRGGBB`, `rgb(...)` o `hsl(...)`.
 
+#Citas y alertas
+
+• Cita en bloque: > texto (usa >> para citas anidadas).
+• Alertas de GitHub: > [!NOTE], > [!TIP], > [!IMPORTANT], > [!WARNING] y > [!CAUTION] en la primera línea de una cita.
 
 #Listas y tareas
 
